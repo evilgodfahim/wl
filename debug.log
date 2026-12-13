@@ -1,66 +1,59 @@
-2026-12-12 11:45:05,721 INFO: Fetching section: https://apnews.com/world-news
-2026-12-12 11:45:05,721 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
-2026-12-12 11:45:05,722 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-12 11:47:06,232 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
-2026-12-12 11:47:06,232 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1797075905723, "endTimestamp": 1797076026231, "version": "3.5.2"}
-2026-12-12 11:47:06,232 DEBUG: fetch_page: FlareSolverr attempt 1 failed for https://apnews.com/world-news
-2026-12-12 11:47:08,233 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
-2026-12-12 11:47:08,233 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-12 11:48:56,877 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 1579018
-2026-12-12 11:48:56,884 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 2)
-2026-12-12 11:48:56,886 DEBUG: Saved HTML to apnews.html (1501507 bytes)
-2026-12-12 11:48:57,220 INFO: Section https://apnews.com/world-news — card selector matched 92 articles
-2026-12-12 11:48:57,220 INFO: Fetching section: https://apnews.com/climate-and-environment
-2026-12-12 11:48:57,220 DEBUG: FlareSolverr GET -> https://apnews.com/climate-and-environment
-2026-12-12 11:48:57,221 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-12 11:49:05,766 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 2377809
-2026-12-12 11:49:05,777 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
-2026-12-12 11:49:05,780 DEBUG: Saved HTML to apnews.html (2288931 bytes)
-2026-12-12 11:49:06,063 INFO: Section https://apnews.com/climate-and-environment — card selector matched 101 articles
-2026-12-12 11:49:06,064 INFO: Total unique articles across all sections: 183
-2026-12-12 11:49:06,066 INFO: Loaded existing XML: pau.xml
-2026-12-12 11:49:06,066 INFO: Existing items in feed: 500
-2026-12-12 11:49:06,066 DEBUG: Added: [5d7575b9] https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d
-2026-12-12 11:49:06,066 DEBUG: Added: [34f2499a] https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972
-2026-12-12 11:49:06,066 DEBUG: Added: [3a6bec67] https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d
-2026-12-12 11:49:06,067 DEBUG: Added: [cc465128] https://apnews.com/article/guggenheim-abu-dhabi-opening-frank-gehry-eb9208c5c58619d3c9627b1f2bcb2c67
-2026-12-12 11:49:06,067 DEBUG: Added: [e3671dc6] https://apnews.com/article/trump-administration-housing-lawsuit-mixed-status-649de21f693534fa7839eb653e5d8b6f
-2026-12-12 11:49:06,067 DEBUG: Added: [cad98b16] https://apnews.com/article/malaysia-china-rail-bri-us-2fa63e4a46bb98f06f5de2be19dc7763
-2026-12-12 11:49:06,067 DEBUG: Added: [13e2eadd] https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74
-2026-12-12 11:49:06,067 DEBUG: Added: [82a5623d] https://apnews.com/article/spain-carles-puigdemont-catalonia-separatist-return-6f0ba566cfe7df5fdc41b813be4ab6d6
-2026-12-12 11:49:06,067 DEBUG: Added: [e0670612] https://apnews.com/article/oldest-person-ethel-caterham-dies-21cbdbb8165cd2b84b695c26b9c7076b
-2026-12-12 11:49:06,067 DEBUG: Added: [b9df0c59] https://apnews.com/article/myamar-malaysia-repatriation-yangon-74398300eedadac698a1d4ffcc6c82ff
-2026-12-12 11:49:06,067 DEBUG: Added: [06e4654f] https://apnews.com/article/pain-discomfort-normal-aging-injury-sickness-a19461edaafb861975d5a3b2fc123a59
-2026-12-12 11:49:06,067 DEBUG: Added: [5efbadf3] https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d
-2026-12-12 11:49:06,067 DEBUG: Added: [e9e36287] https://apnews.com/article/crime-new-york-subway-liang-jiecai-murders-a2e7f9ee0fa05956aeba2292061e1601
-2026-12-12 11:49:06,067 DEBUG: Added: [51e36efa] https://apnews.com/article/luigi-mangione-sentencing-letter-unitedhealthcare-ceo-196be03fd87ed31e949f86a86cc1cb7e
-2026-12-12 11:49:06,067 DEBUG: Added: [b0186a86] https://apnews.com/article/canada-india-modi-visit-carney-04764c626bb9d83a1aa1f2711492f429
-2026-12-12 11:49:06,067 DEBUG: Added: [d5edc87b] https://apnews.com/article/japan-punch-monkey-zoo-toy-death-6408aa864ebefc08751f7efc728ceb50
-2026-12-12 11:49:06,067 DEBUG: Added: [965678d2] https://apnews.com/article/kosher-christmas-cookies-candy-jewish-dietary-b69fedea600cef3de940158ce47bcfe9
-2026-12-12 11:49:06,067 DEBUG: Added: [e04cca22] https://apnews.com/photo-gallery/filipino-clockmaker-works-preserving-craft-photos-a751310d701f408da2069e8be0f681cc
-2026-12-12 11:49:06,067 DEBUG: Added: [03f74885] https://apnews.com/photo-gallery/liang-jiecai-subway-beating-death-nyc-photos-515b6f1bd80b83246927af70a787b796
-2026-12-12 11:49:06,067 DEBUG: Added: [b65555fc] https://apnews.com/photo-gallery/aftermath-deadly-shooting-milwaukee-mosque-photos-1accdcd353e5406b81feea53d1064a05
-2026-12-12 11:49:06,067 DEBUG: Added: [529800c7] https://apnews.com/article/brazil-economy-markets-d9a2a06bfcf34df5585f93ddc763c89b
-2026-12-12 11:49:06,067 DEBUG: Added: [7b4f0de4] https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4
-2026-12-12 11:49:06,067 DEBUG: Added: [54ad872e] https://apnews.com/article/ambler-access-road-alaska-takeaways-941d0f050728125567f9b7e3723f359e
-2026-12-12 11:49:06,067 DEBUG: Added: [5a1bd295] https://apnews.com/photo-gallery/climate-alaska-hunting-6e7e01d287cd11515edfd0f31bda808e
-2026-12-12 11:49:06,067 DEBUG: Added: [9a0a64a9] https://apnews.com/article/deforestation-canada-climate-indigenous-protest-71a58528849f49bae9e3600c8283a64c
-2026-12-12 11:49:06,067 DEBUG: Added: [c35ed370] https://apnews.com/article/brazil-amazon-indigenous-cattle-bananal-island-3c889a4b84dc788177267cc6efe49133
-2026-12-12 11:49:06,067 DEBUG: Added: [c24328d0] https://apnews.com/article/diwali-india-air-pollution-health-climate-0e05558e5c306397850df463c6a025e7
-2026-12-12 11:49:06,067 DEBUG: Added: [cde0a6e1] https://apnews.com/article/climate-schools-cafeterias-lunch-food-waste-students-5eb1b6b9d0b45d990d790cd5c4b9cea1
-2026-12-12 11:49:06,067 DEBUG: Added: [443614e8] https://apnews.com/article/halloween-costumes-sustainability-clothes-swap-ffdbbb167bac4248cf990ee1748bb38a
-2026-12-12 11:49:06,067 DEBUG: Added: [19ba351f] https://apnews.com/article/reusable-bags-recycling-donate-microplastics-declutter-e05dbf5444bebd1ad16db11c170900ed
-2026-12-12 11:49:06,067 DEBUG: Added: [5960751e] https://apnews.com/article/weather-heat-wave-clothing-fabrics-cooling-a15bf647a164d557500c873dab6ee7f0
-2026-12-12 11:49:06,067 DEBUG: Added: [deb4d342] https://apnews.com/article/air-conditioning-settings-savings-heat-wave-535f0b7d38a2e1e68812d4c23450cef8
-2026-12-12 11:49:06,067 DEBUG: Added: [6bb0efc1] https://apnews.com/article/ai-energy-water-climate-change-pollution-environment-77c9de6f9c6326c12d8d18e20dc99c44
-2026-12-12 11:49:06,068 DEBUG: Added: [0772701b] https://apnews.com/article/travel-heat-safety-tips-vacation-health-f0f5d3e4b97c6074a5d59e74f194bc6e
-2026-12-12 11:49:06,068 DEBUG: Added: [f0168b8f] https://apnews.com/article/sustainable-denim-dye-environmental-process-find-jeans-2d1d7c360c2df0fbb7d528a26a7e8163
-2026-12-12 11:49:06,068 DEBUG: Added: [7e8ad131] https://apnews.com/article/climate-change-india-yak-herding-himalayas-fc74b13ae793e52647b1bf5d0b5a26f1
-2026-12-12 11:49:06,068 DEBUG: Added: [975ad300] https://apnews.com/article/summer-weddings-heat-indoors-outdoors-climate-change-08e8cb36f67b5a88b7b9f8c063e17cf5
-2026-12-12 11:49:06,068 DEBUG: Added: [652d21e3] https://apnews.com/article/colorado-river-las-vegas-water-conference-a6a1fe585b9c7ee45b8471a8512c57bd
-2026-12-12 11:49:06,068 DEBUG: Added: [2d4791fd] https://apnews.com/article/plastic-pollution-treaty-negotiations-united-nations-1904ff2e66de76f9661b6e36afc9ff0a
-2026-12-12 11:49:06,068 DEBUG: Added: [c7dbbbd6] https://apnews.com/article/nepal-floods-recovery-100-days-12a58478834ab37af1a3f386a0a5ed7a
-2026-12-12 11:49:06,068 INFO: Added 40 new articles to feed
-2026-12-12 11:49:06,068 INFO: Trimmed feed to 500 items
-2026-12-12 11:49:06,073 INFO: Done! Feed saved to pau.xml
-2026-12-12 11:49:06,073 INFO: Debug log saved to debug.log
+2026-12-13 04:04:23,816 INFO: Fetching section: https://apnews.com/world-news
+2026-12-13 04:04:23,816 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
+2026-12-13 04:04:23,818 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-13 04:06:24,533 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
+2026-12-13 04:06:24,533 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1797134663819, "endTimestamp": 1797134784531, "version": "3.5.2"}
+2026-12-13 04:06:24,533 DEBUG: fetch_page: FlareSolverr attempt 1 failed for https://apnews.com/world-news
+2026-12-13 04:06:26,533 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
+2026-12-13 04:06:26,534 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-13 04:08:20,392 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 1579967
+2026-12-13 04:08:20,403 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 2)
+2026-12-13 04:08:20,406 DEBUG: Saved HTML to apnews.html (1502304 bytes)
+2026-12-13 04:08:20,983 INFO: Section https://apnews.com/world-news — card selector matched 94 articles
+2026-12-13 04:08:20,984 INFO: Fetching section: https://apnews.com/climate-and-environment
+2026-12-13 04:08:20,984 DEBUG: FlareSolverr GET -> https://apnews.com/climate-and-environment
+2026-12-13 04:08:20,985 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-13 04:08:33,135 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 2367901
+2026-12-13 04:08:33,151 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
+2026-12-13 04:08:33,155 DEBUG: Saved HTML to apnews.html (2279416 bytes)
+2026-12-13 04:08:33,659 INFO: Section https://apnews.com/climate-and-environment — card selector matched 101 articles
+2026-12-13 04:08:33,660 INFO: Total unique articles across all sections: 185
+2026-12-13 04:08:33,663 INFO: Loaded existing XML: pau.xml
+2026-12-13 04:08:33,664 INFO: Existing items in feed: 500
+2026-12-13 04:08:33,664 DEBUG: Added: [8b3d4b10] https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d
+2026-12-13 04:08:33,664 DEBUG: Added: [33ef2035] https://apnews.com/article/serbia-explosion-baric-what-to-know-ef9bfc916447106c3e0c51f2b53d9759
+2026-12-13 04:08:33,664 DEBUG: Added: [f131145f] https://apnews.com/article/israel-gaza-newborn-baby-strike-palestinians-eisenkot-6bdfbc70bacaa5632eebc0f22beaee94
+2026-12-13 04:08:33,664 DEBUG: Added: [950621ef] https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade
+2026-12-13 04:08:33,664 DEBUG: Added: [005682ed] https://apnews.com/article/oldest-person-ethel-caterham-dies-21cbdbb8165cd2b84b695c26b9c7076b
+2026-12-13 04:08:33,664 DEBUG: Added: [451cc4fb] https://apnews.com/article/syria-prisoner-saydnaya-omar-alshogre-1df38159538815b8511542941729f900
+2026-12-13 04:08:33,665 DEBUG: Added: [582b5791] https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03
+2026-12-13 04:08:33,665 DEBUG: Added: [6e59572d] https://apnews.com/article/jd-vance-speech-trump-immigration-ceos-33e62d28f3abcb438ffad6bd223927f9
+2026-12-13 04:08:33,665 DEBUG: Added: [ac40a240] https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58
+2026-12-13 04:08:33,665 DEBUG: Added: [26ed7f88] https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684
+2026-12-13 04:08:33,665 DEBUG: Added: [389869b0] https://apnews.com/article/japan-monarchy-emperor-aiko-takaichi-politics-right-wing-e02aef112dd236c4657c0aee72beb908
+2026-12-13 04:08:33,665 DEBUG: Added: [513b6eec] https://apnews.com/article/haiti-security-evacuation-carrefour-fb94f250eb33c06bffce2424f96b8e18
+2026-12-13 04:08:33,665 DEBUG: Added: [e8713ac9] https://apnews.com/article/nicaragua-ortega-rosario-murillo-sandinist-86c8ed0baf3838ad605b66874ddd59aa
+2026-12-13 04:08:33,665 DEBUG: Added: [874d651a] https://apnews.com/article/mexico-guadalupe-virgin-catholic-church-6f13ccc0b17e1f626cec25ebcd1c888d
+2026-12-13 04:08:33,665 DEBUG: Added: [a41a97ff] https://apnews.com/article/kenya-maasai-olympics-lions-30165bb03db5e38124c707c53166060f
+2026-12-13 04:08:33,665 DEBUG: Added: [63e8460a] https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930
+2026-12-13 04:08:33,665 DEBUG: Added: [1171d19e] https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-612cd5e5255642b4eec070f0ac06e8a7
+2026-12-13 04:08:33,665 DEBUG: Added: [251fa53b] https://apnews.com/article/mosque-milwaukee-gunman-attack-killing-cair-3eafc6c93d83aa463b01d92f7d2e2edf
+2026-12-13 04:08:33,666 DEBUG: Added: [ea5bbb34] https://apnews.com/article/boston-marathon-bombing-dzhokhar-tsarnaev-appeal-620b28e9811215c24edc87e9596e0e64
+2026-12-13 04:08:33,666 DEBUG: Added: [1ff1a51a] https://apnews.com/photo-gallery/photos-show-evacuated-families-arriving-haiti-s-capital-international-forces-battle-gangs-cd26d967e08b46b697805fb749ec0878
+2026-12-13 04:08:33,666 DEBUG: Added: [3bae6a46] https://apnews.com/photo-gallery/new-york-general-news-da913f748486431cb1dcb96cb01c1dcf
+2026-12-13 04:08:33,666 DEBUG: Added: [c7d88b40] https://apnews.com/photo-gallery/tunnel-vision-life-new-york-city-s-subways-photos-68ca61015e1e412d8e8d8bf8eb499a29
+2026-12-13 04:08:33,666 DEBUG: Added: [e53a4769] https://apnews.com/article/germany-far-right-protest-7a53963f844d105eb76e0456f21bbc5d
+2026-12-13 04:08:33,666 DEBUG: Added: [11456f67] https://apnews.com/article/g20-trump-miami-doral-china-iran-russia-2fae2c5c166e7c91132910f8aaa9356c
+2026-12-13 04:08:33,666 DEBUG: Added: [69efdde7] https://apnews.com/photo-gallery/photos-show-huge-blast-serbian-explosives-factory-causing-fatalities-injuring-hundreds-9285b79abb78493ba4677d7d3396371d
+2026-12-13 04:08:33,666 DEBUG: Added: [ba551f37] https://apnews.com/article/ryanair-jet2-wizz-air-data-breach-f55b74dd4ef656c81f7b755b0c1205fd
+2026-12-13 04:08:33,666 DEBUG: Added: [02986da6] https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972
+2026-12-13 04:08:33,666 DEBUG: Added: [e448c469] https://apnews.com/article/saamaka-tribe-suriname-logging-mapping-mining-illegal-land-rights-forest-14c351b8f98f1102a1df0fe539e870ed
+2026-12-13 04:08:33,667 DEBUG: Added: [ffb48dfb] https://apnews.com/article/colombia-indigenous-children-farc-drugs-recruitment-520cbff5c46a0959d134f5a0b14b0748
+2026-12-13 04:08:33,667 DEBUG: Added: [f135b3e1] https://apnews.com/article/colombia-indigenous-children-farc-drugs-recruitment-50165b4d5fdfef93b71736cc84b7f480
+2026-12-13 04:08:33,667 DEBUG: Added: [3a10d4b7] https://apnews.com/article/colombia-indigenous-land-protection-cauca-farc-youth-f4de70775dfdd3986af377d297e26e7c
+2026-12-13 04:08:33,667 DEBUG: Added: [4cb04702] https://apnews.com/article/colombia-indigenous-youth-environmental-defense-violence-84c45de79a0bf6f52e5949e01ddbb3f5
+2026-12-13 04:08:33,667 DEBUG: Added: [21c2b9a5] https://apnews.com/article/tornado-mississippi-storm-0d84d99bf1c8619888bd9695e3ac00b2
+2026-12-13 04:08:33,667 INFO: Added 33 new articles to feed
+2026-12-13 04:08:33,667 INFO: Trimmed feed to 500 items
+2026-12-13 04:08:33,676 INFO: Done! Feed saved to pau.xml
+2026-12-13 04:08:33,676 INFO: Debug log saved to debug.log
