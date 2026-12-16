@@ -1,45 +1,97 @@
-2026-12-15 06:19:19,025 INFO: Fetching section: https://apnews.com/world-news
-2026-12-15 06:19:19,026 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
-2026-12-15 06:19:19,027 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-15 06:21:19,781 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
-2026-12-15 06:21:19,781 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1797315559029, "endTimestamp": 1797315679780, "version": "3.5.2"}
-2026-12-15 06:21:19,782 DEBUG: fetch_page: FlareSolverr attempt 1 failed for https://apnews.com/world-news
-2026-12-15 06:21:21,782 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
-2026-12-15 06:21:21,783 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-15 06:23:21,851 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
-2026-12-15 06:23:21,852 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1797315681784, "endTimestamp": 1797315801851, "version": "3.5.2"}
-2026-12-15 06:23:21,852 DEBUG: fetch_page: FlareSolverr attempt 2 failed for https://apnews.com/world-news
-2026-12-15 06:23:25,853 DEBUG: Starting new HTTPS connection (1): apnews.com:443
-2026-12-15 06:23:25,907 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
-2026-12-15 06:23:25,907 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
-2026-12-15 06:23:25,908 DEBUG: fetch_page: simple_get attempt 1 failed for https://apnews.com/world-news
-2026-12-15 06:23:27,409 DEBUG: Starting new HTTPS connection (1): apnews.com:443
-2026-12-15 06:23:27,443 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
-2026-12-15 06:23:27,443 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
-2026-12-15 06:23:27,444 DEBUG: fetch_page: simple_get attempt 2 failed for https://apnews.com/world-news
-2026-12-15 06:23:30,445 DEBUG: Starting new HTTPS connection (1): apnews.com:443
-2026-12-15 06:23:30,476 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
-2026-12-15 06:23:30,477 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
-2026-12-15 06:23:30,478 DEBUG: fetch_page: simple_get attempt 3 failed for https://apnews.com/world-news
-2026-12-15 06:23:34,978 WARNING: fetch_page: all attempts failed for https://apnews.com/world-news
-2026-12-15 06:23:34,978 WARNING: scrape_section: failed to fetch https://apnews.com/world-news
-2026-12-15 06:23:34,978 INFO: Fetching section: https://apnews.com/climate-and-environment
-2026-12-15 06:23:34,978 DEBUG: FlareSolverr GET -> https://apnews.com/climate-and-environment
-2026-12-15 06:23:34,979 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-15 06:24:45,493 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 2372163
-2026-12-15 06:24:45,508 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
-2026-12-15 06:24:45,512 DEBUG: Saved HTML to apnews.html (2284596 bytes)
-2026-12-15 06:24:46,146 INFO: Section https://apnews.com/climate-and-environment — card selector matched 101 articles
-2026-12-15 06:24:46,146 INFO: Total unique articles across all sections: 101
-2026-12-15 06:24:46,151 INFO: Loaded existing XML: pau.xml
-2026-12-15 06:24:46,151 INFO: Existing items in feed: 500
-2026-12-15 06:24:46,151 DEBUG: Added: [da996ba1] https://apnews.com/article/climate-photography-wildfires-extreme-weather-deforestation-oceans-e8b3b7c7afddb855c5a1a981ccb8f201
-2026-12-15 06:24:46,151 DEBUG: Added: [17eb78bc] https://apnews.com/article/nomads-sahara-desert-disappearing-morocco-c3c1a2f60163967ac9e689c2b9f10be1
-2026-12-15 06:24:46,151 DEBUG: Added: [3d186bcd] https://apnews.com/article/south-africa-urban-farming-hunger-hydroponics-a44710fdffa616aa4d0bbb944a04e7e9
-2026-12-15 06:24:46,152 DEBUG: Added: [29acb37e] https://apnews.com/article/winter-storm-east-coast-florida-4e889ffba4adfb0d3ab1b699ef63f796
-2026-12-15 06:24:46,152 DEBUG: Added: [f59ff241] https://apnews.com/article/honolulu-fuel-spill-cleanup-waste-incineration-9be9fd16adf9872c42372b384dc7ebfd
-2026-12-15 06:24:46,152 DEBUG: Added: [2042faff] https://apnews.com/article/bp-north-sea-oil-gas-sale-serica-79af7cd1778303d6d56ed1a5c9f83c35
-2026-12-15 06:24:46,152 INFO: Added 6 new articles to feed
-2026-12-15 06:24:46,152 INFO: Trimmed feed to 500 items
-2026-12-15 06:24:46,160 INFO: Done! Feed saved to pau.xml
-2026-12-15 06:24:46,160 INFO: Debug log saved to debug.log
+2026-12-16 02:32:57,044 INFO: Fetching section: https://apnews.com/world-news
+2026-12-16 02:32:57,044 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
+2026-12-16 02:32:57,046 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-16 02:34:57,668 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
+2026-12-16 02:34:57,668 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1797388377047, "endTimestamp": 1797388497667, "version": "3.5.2"}
+2026-12-16 02:34:57,669 DEBUG: fetch_page: FlareSolverr attempt 1 failed for https://apnews.com/world-news
+2026-12-16 02:34:59,669 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
+2026-12-16 02:34:59,670 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-16 02:36:56,351 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 1563203
+2026-12-16 02:36:56,360 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 2)
+2026-12-16 02:36:56,362 DEBUG: Saved HTML to apnews.html (1486253 bytes)
+2026-12-16 02:36:56,743 INFO: Section https://apnews.com/world-news — card selector matched 95 articles
+2026-12-16 02:36:56,743 INFO: Fetching section: https://apnews.com/climate-and-environment
+2026-12-16 02:36:56,743 DEBUG: FlareSolverr GET -> https://apnews.com/climate-and-environment
+2026-12-16 02:36:56,744 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-16 02:37:07,573 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 2378186
+2026-12-16 02:37:07,588 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
+2026-12-16 02:37:07,591 DEBUG: Saved HTML to apnews.html (2290217 bytes)
+2026-12-16 02:37:07,893 INFO: Section https://apnews.com/climate-and-environment — card selector matched 101 articles
+2026-12-16 02:37:07,894 INFO: Total unique articles across all sections: 182
+2026-12-16 02:37:07,897 INFO: Loaded existing XML: pau.xml
+2026-12-16 02:37:07,897 INFO: Existing items in feed: 500
+2026-12-16 02:37:07,897 DEBUG: Added: [a39028e4] https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e
+2026-12-16 02:37:07,897 DEBUG: Added: [c01cabba] https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150
+2026-12-16 02:37:07,897 DEBUG: Added: [825a681b] https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84
+2026-12-16 02:37:07,897 DEBUG: Added: [c3c212e0] https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142
+2026-12-16 02:37:07,897 DEBUG: Added: [a061f709] https://apnews.com/article/serbia-blast-eu-help-investigation-3f0e054fefddd04f2a5be905fe928ec5
+2026-12-16 02:37:07,897 DEBUG: Added: [81e0e1d1] https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d
+2026-12-16 02:37:07,897 DEBUG: Added: [9184e2c9] https://apnews.com/article/mexico-carlos-aguilar-leon-influencers-killed-mexico-violence-irapuato-79945280a46ce0449829d1dce33744a9
+2026-12-16 02:37:07,897 DEBUG: Added: [694342f3] https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d
+2026-12-16 02:37:07,897 DEBUG: Added: [22596760] https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f
+2026-12-16 02:37:07,897 DEBUG: Added: [e6c506c2] https://apnews.com/video/russia-and-ukraine-exchange-500-prisoners-from-each-side-in-first-stage-of-swap-54e27a705ade46eb98d172bf357859f7
+2026-12-16 02:37:07,897 DEBUG: Added: [b5a4b6dd] https://apnews.com/video/speaking-of-world-leaders-trump-says-there-are-a-few-he-doesnt-like-at-g20-dinner-982fb38630714d57be850c30ac5585e5
+2026-12-16 02:37:07,897 DEBUG: Added: [ab8c652c] https://apnews.com/article/israel-hamas-attack-inquiry-eisenkot-netanyahu-7a0f024a2ada1678e6ef377da7ba849f
+2026-12-16 02:37:07,898 DEBUG: Added: [908e31b2] https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60
+2026-12-16 02:37:07,898 DEBUG: Added: [16527586] https://apnews.com/article/israel-european-union-kallas-eisenkot-west-bank-12f16b274dc96bcc6a69efefaad69bd3
+2026-12-16 02:37:07,898 DEBUG: Added: [8b0d8ec7] https://apnews.com/article/russia-ukraine-war-black-sea-drone-attack-syrians-ed809b39cd291358c6959a8eb4aa64a1
+2026-12-16 02:37:07,898 DEBUG: Added: [fbe965fb] https://apnews.com/article/jfk-airport-planes-collide-new-york-d8b5a120990f054a3068c2cf3c04264b
+2026-12-16 02:37:07,898 DEBUG: Added: [6550064d] https://apnews.com/article/trump-russia-ukraine-putin-zelenskyy-47312caf28beea6dd15b103b8c792d95
+2026-12-16 02:37:07,898 DEBUG: Added: [3e298ae3] https://apnews.com/photo-gallery/ukrainian-soldiers-return-captivity-prisoner-swap-with-russia-photos-dc7cc9f49c3d4128adbbea78887fa054
+2026-12-16 02:37:07,898 DEBUG: Added: [8e4d7fda] https://apnews.com/article/france-ukraine-russia-fire-point-freya-patriots-9de3e5c13e5d27941cb69022f808f208
+2026-12-16 02:37:07,898 DEBUG: Added: [1ea58377] https://apnews.com/article/producer-prices-inflation-economy-10e4144b7cafa0c7118e7bed8a536383
+2026-12-16 02:37:07,898 DEBUG: Added: [59326a61] https://apnews.com/article/holidays-costs-budget-travel-airfare-fuel-prices-3fd1e802cbd640eb26465bcc87c99862
+2026-12-16 02:37:07,898 DEBUG: Added: [703b2e17] https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381
+2026-12-16 02:37:07,898 DEBUG: Added: [853fc9f6] https://apnews.com/article/klarna-bnpl-ftc-buyer-protection-refunds-0d3f16c8102ecce2c7c3c99cffee468f
+2026-12-16 02:37:07,898 DEBUG: Added: [d64302a1] https://apnews.com/article/woolworths-cyberattack-bunnings-australia-customer-data-hackers-40cfabe0729ebd9aa6aef460ac64d43b
+2026-12-16 02:37:07,898 DEBUG: Added: [7dfbad6e] https://apnews.com/article/pakistan-militant-attack-costal-highway-balochistan-73760c003f55aed2f4c22c0d48f7a90c
+2026-12-16 02:37:07,898 DEBUG: Added: [70e12563] https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45
+2026-12-16 02:37:07,898 DEBUG: Added: [7836ea04] https://apnews.com/article/india-us-interim-trade-deal-tariffs-trump-modi-3a551a6e7372d857076c2a4fe44fa081
+2026-12-16 02:37:07,898 DEBUG: Added: [28c4b956] https://apnews.com/article/chief-raoni-indigenous-leader-brazil-obit-f9e7fe8baa98ff1c2910696f55925dcf
+2026-12-16 02:37:07,898 DEBUG: Added: [d1edd48c] https://apnews.com/article/venezuela-delcy-rodriguez-pardon-prisoners-6a31c9dd274ade7b7fa1b005322f10f4
+2026-12-16 02:37:07,898 DEBUG: Added: [d3c7368b] https://apnews.com/article/brazil-indigenous-leader-raoni-funeral-amazon-4a30a8a0a39c64e4c20f5a154f604f81
+2026-12-16 02:37:07,898 DEBUG: Added: [4844c2e5] https://apnews.com/article/colombia-cuba-diplomatic-relations-de-la-espriella-a3175f34009e38e75e4f86f3414b6142
+2026-12-16 02:37:07,898 DEBUG: Added: [459d5f86] https://apnews.com/article/south-africa-rape-law-reform-sexual-assault-gender-violence-constitutional-court-3cefbd2e793564a75ea1317a022e764e
+2026-12-16 02:37:07,898 DEBUG: Added: [66dd8839] https://apnews.com/article/sudan-military-drone-strikes-paramilitary-camp-darfur-c1a1013a6eb0f48e6e70d7c9fe85d3e2
+2026-12-16 02:37:07,898 DEBUG: Added: [f928e3cb] https://apnews.com/article/rwanda-uwase-eu-sanctions-minerals-congo-m23-7f73a2b23b244858886809720616ba37
+2026-12-16 02:37:07,898 DEBUG: Added: [657cbfea] https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d
+2026-12-16 02:37:07,898 DEBUG: Added: [426e4d9c] https://apnews.com/article/cybersecurity-cyberattacks-unemployment-missouri-virginia-governor-1256c8fe80d13b0aa2ee2dee36e22d81
+2026-12-16 02:37:07,898 DEBUG: Added: [c276230e] https://apnews.com/article/san-francisco-border-patrol-officer-shooting-driver-bffbe447f28c960a09eb5291e53222eb
+2026-12-16 02:37:07,898 DEBUG: Added: [148f127a] https://apnews.com/article/minnesota-fema-disasters-omb-russ-vought-fraud-a238124da3e10fe781f1a36c1cfb32bc
+2026-12-16 02:37:07,898 DEBUG: Added: [48e401f9] https://apnews.com/article/transgender-sports-supreme-court-2a95e9d9c6237d94d32f08de68b00ae8
+2026-12-16 02:37:07,898 DEBUG: Added: [46fcb989] https://apnews.com/article/britain-burnham-xi-jinping-li-qiang-visit-balmoral-f42bf349e182e461f73747c6ffa8f621
+2026-12-16 02:37:07,899 DEBUG: Added: [8e758a79] https://apnews.com/article/japan-china-spying-release-prison-0db559c0e33581627eed3787c4330cfb
+2026-12-16 02:37:07,899 DEBUG: Added: [5f2dd22d] https://apnews.com/article/cuba-pardons-prisoners-political-christmas-holy-see-dbfeb219aa7e10fbcf750bce85f8728b
+2026-12-16 02:37:07,899 DEBUG: Added: [e92971ba] https://apnews.com/article/new-zealand-mine-explosion-manslaughter-changes-2dec01dbc331cfad3486aae46548a8ce
+2026-12-16 02:37:07,899 DEBUG: Added: [26ea6c57] https://apnews.com/article/mexico-brazil-canada-g20-trade-agreement-trump-7c1c2acc7410681e06c0b61f8d4d3a77
+2026-12-16 02:37:07,899 DEBUG: Added: [74654686] https://apnews.com/article/bahamas-clayton-fernander-police-drugs-new-york-ceec87d05c18e4873a3eab92660c982a
+2026-12-16 02:37:07,899 DEBUG: Added: [061cff63] https://apnews.com/article/oscar-shortlists-digger-dune-odyssey-42928bbb5d453887b76b9a4d6d578645
+2026-12-16 02:37:07,899 DEBUG: Added: [32e22162] https://apnews.com/article/polymarket-maduro-raid-soldier-intel-1b5ce218efab02267c15b723553588ac
+2026-12-16 02:37:07,899 DEBUG: Added: [530cafc6] https://apnews.com/article/uganda-former-army-chief-muntu-arrest-bf4fb95461296978c9976976f792867b
+2026-12-16 02:37:07,899 DEBUG: Added: [db17922d] https://apnews.com/article/carney-g20-trump-tariffs-ai-d947651beeab52169dc6be331c646f90
+2026-12-16 02:37:07,899 DEBUG: Added: [fa100112] https://apnews.com/article/haiti-carrefour-un-killed-salvador-vectus-gangs-80f76b87f2bd1e1f6bac0a0206b719de
+2026-12-16 02:37:07,899 DEBUG: Added: [49ff65cb] https://apnews.com/article/trump-bbc-media-defamation-lawsuit-aca07d5f22096f1483768085db600647
+2026-12-16 02:37:07,899 DEBUG: Added: [c832e830] https://apnews.com/article/colombia-drone-attack-cauca-de-la-espriella-eln-farc-emc-71981f37724a6e69514751263417425a
+2026-12-16 02:37:07,899 DEBUG: Added: [bfbf0402] https://apnews.com/article/serbia-blast-defense-industry-europe-russia-iskra-beb2385e4ea476a03436dee667087c11
+2026-12-16 02:37:07,899 DEBUG: Added: [9dfc155a] https://apnews.com/article/bodies-ethiopians-suspected-migrant-drowning-zambia-44ffc9f2a213908ac6499b0a191e5742
+2026-12-16 02:37:07,899 DEBUG: Added: [76ebbc2c] https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4
+2026-12-16 02:37:07,899 DEBUG: Added: [1a76c60d] https://apnews.com/article/germany-politics-afd-far-right-protests-4b41f76edc4f31206aa88f762e1d0e5a
+2026-12-16 02:37:07,899 DEBUG: Added: [a64ee6b0] https://apnews.com/article/south-africa-benin-activist-bribery-seba-752d2c75005a8bd37cdb8e48d766a7c1
+2026-12-16 02:37:07,899 DEBUG: Added: [58699e12] https://apnews.com/article/vatican-pope-technology-artificial-intelligence-warfare-222e4e1c8ff55eacee24bf29a18009cc
+2026-12-16 02:37:07,899 DEBUG: Added: [867142b1] https://apnews.com/article/france-kolinka-tribute-marine-le-pen-far-right-9371e7ab9b13a237664670820992083b
+2026-12-16 02:37:07,899 DEBUG: Added: [f4ff728a] https://apnews.com/photo-gallery/earthquakes-papal-fervor-ap-photos-that-defined-2026-latin-america-caribbean-a305684a3b11482da6b2b26c26d2455c
+2026-12-16 02:37:07,899 DEBUG: Added: [b33bdd8a] https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-663ea8e596690cf77f04656b5598c39f
+2026-12-16 02:37:07,899 DEBUG: Added: [92082de5] https://apnews.com/article/immigration-crackdown-trump-private-prisons-7f8f3938406304a0e7f1d54678c2d092
+2026-12-16 02:37:07,899 DEBUG: Added: [9ab98499] https://apnews.com/article/canada-porter-airlines-pilots-union-strike-notice-1c9c40021f25c6c32220102799605dd7
+2026-12-16 02:37:07,899 DEBUG: Added: [179cc7e1] https://apnews.com/article/north-korea-nuclear-forces-us-south-ee4e1f570dafdd946c17921ca610a438
+2026-12-16 02:37:07,899 DEBUG: Added: [3bfd0006] https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193
+2026-12-16 02:37:07,899 DEBUG: Added: [1c31281e] https://apnews.com/article/justice-department-iraq-war-deportation-c9690e3b70e49bb850405395020e14f2
+2026-12-16 02:37:07,899 DEBUG: Added: [c332a42d] https://apnews.com/article/ikea-marathon-london-furniture-store-race-c8a784fa2260657ba8e2aad00272c756
+2026-12-16 02:37:07,900 DEBUG: Added: [bca46a2b] https://apnews.com/article/iran-niger-sahel-araghchi-africa-us-99310429f1ca42effe7cbc6b6ee48ee5
+2026-12-16 02:37:07,900 DEBUG: Added: [7befb902] https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4
+2026-12-16 02:37:07,900 DEBUG: Added: [a116c5ec] https://apnews.com/article/trump-lincoln-memorial-promenade-d9c2f1b797121afa3c0f88d245dafa22
+2026-12-16 02:37:07,900 DEBUG: Added: [4acd0ee8] https://apnews.com/article/dilley-texas-immigration-detention-water-b9cb20e9bb941255974e330752d1f89d
+2026-12-16 02:37:07,900 INFO: Added 71 new articles to feed
+2026-12-16 02:37:07,900 INFO: Trimmed feed to 500 items
+2026-12-16 02:37:07,905 INFO: Done! Feed saved to pau.xml
+2026-12-16 02:37:07,905 INFO: Debug log saved to debug.log
