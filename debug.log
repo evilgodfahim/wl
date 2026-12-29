@@ -1,32 +1,40 @@
-2026-12-29 02:51:18,143 INFO: Fetching section: https://apnews.com/world-news
-2026-12-29 02:51:18,143 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
-2026-12-29 02:51:18,144 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-29 02:51:54,696 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 1635198
-2026-12-29 02:51:54,707 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
-2026-12-29 02:51:54,710 DEBUG: Saved HTML to apnews.html (1556865 bytes)
-2026-12-29 02:51:55,222 INFO: Section https://apnews.com/world-news — card selector matched 94 articles
-2026-12-29 02:51:55,223 INFO: Fetching section: https://apnews.com/climate-and-environment
-2026-12-29 02:51:55,223 DEBUG: FlareSolverr GET -> https://apnews.com/climate-and-environment
-2026-12-29 02:51:55,224 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-29 02:52:08,783 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 2371859
-2026-12-29 02:52:08,809 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
-2026-12-29 02:52:08,814 DEBUG: Saved HTML to apnews.html (2283919 bytes)
-2026-12-29 02:52:09,390 INFO: Section https://apnews.com/climate-and-environment — card selector matched 101 articles
-2026-12-29 02:52:09,391 INFO: Total unique articles across all sections: 186
-2026-12-29 02:52:09,395 INFO: Loaded existing XML: pau.xml
-2026-12-29 02:52:09,395 INFO: Existing items in feed: 500
-2026-12-29 02:52:09,395 DEBUG: Added: [edb7d4f7] https://apnews.com/video/north-korean-leader-kim-opens-new-ski-resort-daughter-shown-skiing-again-000001a2bb44da94a5bffb6efb960000
-2026-12-29 02:52:09,396 DEBUG: Added: [a2a81461] https://apnews.com/video/ukrainian-forces-show-how-they-launch-flamingo-long-range-missiles-at-russia-000001a2bb76d580a9fabb7f47040000
-2026-12-29 02:52:09,396 DEBUG: Added: [2359c572] https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe
-2026-12-29 02:52:09,396 DEBUG: Added: [5fa3e87d] https://apnews.com/article/equifax-credit-score-settlement-claim-8c9ae52223a6cb254bf40a6d9e91370a
-2026-12-29 02:52:09,396 DEBUG: Added: [1b698019] https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082
-2026-12-29 02:52:09,396 DEBUG: Added: [5d2c534b] https://apnews.com/article/pickleball-asia-popularity-china-vietnam-malaysia-philippines-f360f9e3288dd3086695afcb4d1c4990
-2026-12-29 02:52:09,396 DEBUG: Added: [f0e23b19] https://apnews.com/article/cuba-drones-military-pentagon-trump-73cf69a21ae3bad1cfb95375d74a3c40
-2026-12-29 02:52:09,396 DEBUG: Added: [5645f3e6] https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b
-2026-12-29 02:52:09,396 DEBUG: Added: [d582c56f] https://apnews.com/article/california-sikh-temple-shooting-french-camp-stockton-71cbc9fbebef8be8de76defcafc9a3f5
-2026-12-29 02:52:09,396 DEBUG: Added: [737f21f8] https://apnews.com/article/us-cuba-attack-strikes-miami-diaspora-little-havana-3c12258aa118aafb155ba8547fcbe972
-2026-12-29 02:52:09,396 DEBUG: Added: [4a86c2f7] https://apnews.com/article/cuba-trump-republicans-congress-84b9079075968d978877bae7b96d0d6c
-2026-12-29 02:52:09,397 INFO: Added 11 new articles to feed
-2026-12-29 02:52:09,397 INFO: Trimmed feed to 500 items
-2026-12-29 02:52:09,405 INFO: Done! Feed saved to pau.xml
-2026-12-29 02:52:09,405 INFO: Debug log saved to debug.log
+2026-12-29 10:36:23,353 INFO: Fetching section: https://apnews.com/world-news
+2026-12-29 10:36:23,353 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
+2026-12-29 10:36:23,355 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-29 10:38:23,907 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
+2026-12-29 10:38:23,908 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1798540583356, "endTimestamp": 1798540703906, "version": "3.5.2"}
+2026-12-29 10:38:23,908 DEBUG: fetch_page: FlareSolverr attempt 1 failed for https://apnews.com/world-news
+2026-12-29 10:38:25,908 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
+2026-12-29 10:38:25,909 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-29 10:40:26,012 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
+2026-12-29 10:40:26,012 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1798540705910, "endTimestamp": 1798540826011, "version": "3.5.2"}
+2026-12-29 10:40:26,012 DEBUG: fetch_page: FlareSolverr attempt 2 failed for https://apnews.com/world-news
+2026-12-29 10:40:30,013 DEBUG: Starting new HTTPS connection (1): apnews.com:443
+2026-12-29 10:40:30,083 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
+2026-12-29 10:40:30,084 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
+2026-12-29 10:40:30,084 DEBUG: fetch_page: simple_get attempt 1 failed for https://apnews.com/world-news
+2026-12-29 10:40:31,585 DEBUG: Starting new HTTPS connection (1): apnews.com:443
+2026-12-29 10:40:31,623 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
+2026-12-29 10:40:31,623 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
+2026-12-29 10:40:31,624 DEBUG: fetch_page: simple_get attempt 2 failed for https://apnews.com/world-news
+2026-12-29 10:40:34,625 DEBUG: Starting new HTTPS connection (1): apnews.com:443
+2026-12-29 10:40:34,657 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
+2026-12-29 10:40:34,658 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
+2026-12-29 10:40:34,659 DEBUG: fetch_page: simple_get attempt 3 failed for https://apnews.com/world-news
+2026-12-29 10:40:39,159 WARNING: fetch_page: all attempts failed for https://apnews.com/world-news
+2026-12-29 10:40:39,159 WARNING: scrape_section: failed to fetch https://apnews.com/world-news
+2026-12-29 10:40:39,159 INFO: Fetching section: https://apnews.com/climate-and-environment
+2026-12-29 10:40:39,159 DEBUG: FlareSolverr GET -> https://apnews.com/climate-and-environment
+2026-12-29 10:40:39,160 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-29 10:41:46,555 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 2366099
+2026-12-29 10:41:46,566 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
+2026-12-29 10:41:46,569 DEBUG: Saved HTML to apnews.html (2278742 bytes)
+2026-12-29 10:41:46,878 INFO: Section https://apnews.com/climate-and-environment — card selector matched 101 articles
+2026-12-29 10:41:46,878 INFO: Total unique articles across all sections: 101
+2026-12-29 10:41:46,880 INFO: Loaded existing XML: pau.xml
+2026-12-29 10:41:46,881 INFO: Existing items in feed: 500
+2026-12-29 10:41:46,881 DEBUG: Added: [9bff532c] https://apnews.com/article/romania-bears-festival-dancing-tradition-77b2cdf1e9791443acd477a28df6fafa
+2026-12-29 10:41:46,881 INFO: Added 1 new articles to feed
+2026-12-29 10:41:46,881 INFO: Trimmed feed to 500 items
+2026-12-29 10:41:46,885 INFO: Done! Feed saved to pau.xml
+2026-12-29 10:41:46,885 INFO: Debug log saved to debug.log
