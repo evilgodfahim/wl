@@ -1,40 +1,53 @@
-2026-12-29 10:36:23,353 INFO: Fetching section: https://apnews.com/world-news
-2026-12-29 10:36:23,353 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
-2026-12-29 10:36:23,355 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-29 10:38:23,907 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
-2026-12-29 10:38:23,908 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1798540583356, "endTimestamp": 1798540703906, "version": "3.5.2"}
-2026-12-29 10:38:23,908 DEBUG: fetch_page: FlareSolverr attempt 1 failed for https://apnews.com/world-news
-2026-12-29 10:38:25,908 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
-2026-12-29 10:38:25,909 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-29 10:40:26,012 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
-2026-12-29 10:40:26,012 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1798540705910, "endTimestamp": 1798540826011, "version": "3.5.2"}
-2026-12-29 10:40:26,012 DEBUG: fetch_page: FlareSolverr attempt 2 failed for https://apnews.com/world-news
-2026-12-29 10:40:30,013 DEBUG: Starting new HTTPS connection (1): apnews.com:443
-2026-12-29 10:40:30,083 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
-2026-12-29 10:40:30,084 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
-2026-12-29 10:40:30,084 DEBUG: fetch_page: simple_get attempt 1 failed for https://apnews.com/world-news
-2026-12-29 10:40:31,585 DEBUG: Starting new HTTPS connection (1): apnews.com:443
-2026-12-29 10:40:31,623 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
-2026-12-29 10:40:31,623 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
-2026-12-29 10:40:31,624 DEBUG: fetch_page: simple_get attempt 2 failed for https://apnews.com/world-news
-2026-12-29 10:40:34,625 DEBUG: Starting new HTTPS connection (1): apnews.com:443
-2026-12-29 10:40:34,657 DEBUG: https://apnews.com:443 "GET /world-news HTTP/1.1" 403 None
-2026-12-29 10:40:34,658 DEBUG: simple_get: HTTP 403 for https://apnews.com/world-news
-2026-12-29 10:40:34,659 DEBUG: fetch_page: simple_get attempt 3 failed for https://apnews.com/world-news
-2026-12-29 10:40:39,159 WARNING: fetch_page: all attempts failed for https://apnews.com/world-news
-2026-12-29 10:40:39,159 WARNING: scrape_section: failed to fetch https://apnews.com/world-news
-2026-12-29 10:40:39,159 INFO: Fetching section: https://apnews.com/climate-and-environment
-2026-12-29 10:40:39,159 DEBUG: FlareSolverr GET -> https://apnews.com/climate-and-environment
-2026-12-29 10:40:39,160 DEBUG: Starting new HTTP connection (1): localhost:8191
-2026-12-29 10:41:46,555 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 2366099
-2026-12-29 10:41:46,566 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
-2026-12-29 10:41:46,569 DEBUG: Saved HTML to apnews.html (2278742 bytes)
-2026-12-29 10:41:46,878 INFO: Section https://apnews.com/climate-and-environment — card selector matched 101 articles
-2026-12-29 10:41:46,878 INFO: Total unique articles across all sections: 101
-2026-12-29 10:41:46,880 INFO: Loaded existing XML: pau.xml
-2026-12-29 10:41:46,881 INFO: Existing items in feed: 500
-2026-12-29 10:41:46,881 DEBUG: Added: [9bff532c] https://apnews.com/article/romania-bears-festival-dancing-tradition-77b2cdf1e9791443acd477a28df6fafa
-2026-12-29 10:41:46,881 INFO: Added 1 new articles to feed
-2026-12-29 10:41:46,881 INFO: Trimmed feed to 500 items
-2026-12-29 10:41:46,885 INFO: Done! Feed saved to pau.xml
-2026-12-29 10:41:46,885 INFO: Debug log saved to debug.log
+2026-12-29 18:38:26,057 INFO: Fetching section: https://apnews.com/world-news
+2026-12-29 18:38:26,057 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
+2026-12-29 18:38:26,059 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-29 18:40:26,767 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 500 182
+2026-12-29 18:40:26,768 WARNING: FlareSolverr returned HTTP 500 for https://apnews.com/world-news | body (truncated): {"status": "error", "message": "Error: Error solving the challenge. Timeout after 120.0 seconds.", "startTimestamp": 1798569506060, "endTimestamp": 1798569626766, "version": "3.5.2"}
+2026-12-29 18:40:26,768 DEBUG: fetch_page: FlareSolverr attempt 1 failed for https://apnews.com/world-news
+2026-12-29 18:40:28,768 DEBUG: FlareSolverr GET -> https://apnews.com/world-news
+2026-12-29 18:40:28,769 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-29 18:42:10,640 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 1602844
+2026-12-29 18:42:10,649 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 2)
+2026-12-29 18:42:10,652 DEBUG: Saved HTML to apnews.html (1525299 bytes)
+2026-12-29 18:42:10,954 INFO: Section https://apnews.com/world-news — card selector matched 96 articles
+2026-12-29 18:42:10,955 INFO: Fetching section: https://apnews.com/climate-and-environment
+2026-12-29 18:42:10,955 DEBUG: FlareSolverr GET -> https://apnews.com/climate-and-environment
+2026-12-29 18:42:10,955 DEBUG: Starting new HTTP connection (1): localhost:8191
+2026-12-29 18:42:24,864 DEBUG: http://localhost:8191 "POST /v1 HTTP/1.1" 200 2403582
+2026-12-29 18:42:24,876 DEBUG: fetch_page: got HTML from FlareSolverr (attempt 1)
+2026-12-29 18:42:24,880 DEBUG: Saved HTML to apnews.html (2315773 bytes)
+2026-12-29 18:42:25,234 INFO: Section https://apnews.com/climate-and-environment — card selector matched 101 articles
+2026-12-29 18:42:25,235 INFO: Total unique articles across all sections: 187
+2026-12-29 18:42:25,237 INFO: Loaded existing XML: pau.xml
+2026-12-29 18:42:25,238 INFO: Existing items in feed: 500
+2026-12-29 18:42:25,238 DEBUG: Added: [1aae0ebc] https://apnews.com/article/trump-cuba-western-hemisphere-donroe-doctrine-decd95d5fc1fbd1d67454fe20456cf6b
+2026-12-29 18:42:25,238 DEBUG: Added: [cab0f4d1] https://apnews.com/article/us-cuba-strikes-trump-weapons-criticism-6abbc8ff56392875063e3f21aeb073dd
+2026-12-29 18:42:25,238 DEBUG: Added: [6843fe19] https://apnews.com/article/cuba-us-trump-airstrikes-96ddbd856542463abb5623a5b587d1a5
+2026-12-29 18:42:25,238 DEBUG: Added: [dc3e93b8] https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173
+2026-12-29 18:42:25,238 DEBUG: Added: [634d8fa3] https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026
+2026-12-29 18:42:25,238 DEBUG: Added: [ad66e3fc] https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57
+2026-12-29 18:42:25,238 DEBUG: Added: [e9baabaa] https://apnews.com/article/israel-attorney-general-arabs-incitement-netanyahu-eisenkot-4ea8bad3d16cf63e440880a7193d4de3
+2026-12-29 18:42:25,238 DEBUG: Added: [05c98826] https://apnews.com/article/mideast-israel-gaza-yemen-28-december-2026-3e732799de30514f3e64668d156ed648
+2026-12-29 18:42:25,238 DEBUG: Added: [f35870ca] https://apnews.com/article/taiwan-us-china-trump-remarks-ai-semiconductor-473b93072343e4cb53fab243d1a4800e
+2026-12-29 18:42:25,238 DEBUG: Added: [e805e1a4] https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6
+2026-12-29 18:42:25,238 DEBUG: Added: [4c4eb471] https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0
+2026-12-29 18:42:25,238 DEBUG: Added: [ef6eb1ec] https://apnews.com/article/pakistan-think-tank-records-militants-taliban-dd6a408a061131e8ff6b0088d8519c56
+2026-12-29 18:42:25,238 DEBUG: Added: [a93146c8] https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156
+2026-12-29 18:42:25,238 DEBUG: Added: [07f0f683] https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6
+2026-12-29 18:42:25,238 DEBUG: Added: [b75aacb8] https://apnews.com/article/somalia-us-trump-remittances-ban-555601483c7cddf8cc8d742a45481e1d
+2026-12-29 18:42:25,238 DEBUG: Added: [5491ff90] https://apnews.com/article/nigeria-road-crash-f655e84e5d482b623e5b22f4025f91c0
+2026-12-29 18:42:25,238 DEBUG: Added: [a8eb5a47] https://apnews.com/article/nigeria-plane-crash-xe-jet-abuja-owerri-6259cffbd1cef7a259df31cb8622d691
+2026-12-29 18:42:25,238 DEBUG: Added: [954fe19d] https://apnews.com/article/extreme-weather-rain-snow-california-b476e672f1d59091b2cf89a32829f3b9
+2026-12-29 18:42:25,238 DEBUG: Added: [ba86281d] https://apnews.com/article/hawaii-fire-kona-evacuations-6f4165bd910b5b64aa8aca59e17c9149
+2026-12-29 18:42:25,238 DEBUG: Added: [eb22acc4] https://apnews.com/article/trump-cuba-airstrikes-justification-d5db922ee363de2260bfedb040172641
+2026-12-29 18:42:25,238 DEBUG: Added: [c0093d50] https://apnews.com/article/spain-government-premier-feijoo-coalition-8e233ce7a9ec0b21e9e3cb94a60a901f
+2026-12-29 18:42:25,238 DEBUG: Added: [6a866461] https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7
+2026-12-29 18:42:25,239 DEBUG: Added: [78dc40ae] https://apnews.com/article/pope-leo-vatican-dog-max-chow-pet-a80099b39cb2798825d1251988865d35
+2026-12-29 18:42:25,239 DEBUG: Added: [51a7bce8] https://apnews.com/photo-gallery/see-photos-romanians-marching-through-streets-dancing-bears-festival-48a11ac88290498abe180d7a4bf39c16
+2026-12-29 18:42:25,239 DEBUG: Added: [1d2bbc5e] https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1
+2026-12-29 18:42:25,239 DEBUG: Added: [836e37e2] https://apnews.com/article/uninvited-animals-indoor-bugs-spiders-inaturalist-fe6a615e7d7e854e3a8d3dce43ee1598
+2026-12-29 18:42:25,239 DEBUG: Added: [bbda8058] https://apnews.com/article/gardening-new-years-resolutions-1bb3974cf8f0dd691b04ed8aa6af1f22
+2026-12-29 18:42:25,239 INFO: Added 27 new articles to feed
+2026-12-29 18:42:25,239 INFO: Trimmed feed to 500 items
+2026-12-29 18:42:25,249 INFO: Done! Feed saved to pau.xml
+2026-12-29 18:42:25,249 INFO: Debug log saved to debug.log
